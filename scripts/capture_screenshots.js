@@ -2,8 +2,11 @@ const puppeteer = require('puppeteer');
 const fs = require('fs');
 const path = require('path');
 
+const sharp = require('sharp');
+
 // Target directories
 const OUTPUT_DIR = '/Users/mutlu/Desktop/VoyaTrailScreenshots';
+const REPO_DIR = '/Users/mutlu/Desktop/VoyaTrail/screenshots';
 const BASE_URL = 'http://localhost:8081';
 
 // Helper to sleep/wait
@@ -108,9 +111,39 @@ async function run() {
   }
 
   async function takeScreenshot(filename) {
-    const filePath = path.join(OUTPUT_DIR, filename);
-    await page.screenshot({ path: filePath });
-    console.log(`📸 Captured: ${filename}`);
+    const tempPath = path.join(OUTPUT_DIR, `temp_full_${filename}`);
+    const desktopPath = path.join(OUTPUT_DIR, filename);
+    const repoPath = path.join(REPO_DIR, filename);
+
+    // Ensure repo directory exists
+    if (!fs.existsSync(REPO_DIR)) {
+      fs.mkdirSync(REPO_DIR, { recursive: true });
+    }
+
+    // 1. Capture the raw full-page screenshot
+    await page.screenshot({ path: tempPath });
+
+    // 2. Crop to phone chassis (width: 780, height: 1688, left: 810, top: 106) using sharp
+    try {
+      // Crop and save to repository
+      await sharp(tempPath)
+        .extract({ left: 810, top: 106, width: 780, height: 1688 })
+        .toFile(repoPath);
+
+      // Crop and save to Desktop folder
+      await sharp(tempPath)
+        .extract({ left: 810, top: 106, width: 780, height: 1688 })
+        .toFile(desktopPath);
+
+      console.log(`📸 Captured & Cropped: ${filename}`);
+    } catch (err) {
+      console.error(`❌ Error cropping ${filename}:`, err);
+    } finally {
+      // 3. Clean up temporary full-page file
+      if (fs.existsSync(tempPath)) {
+        fs.unlinkSync(tempPath);
+      }
+    }
     await delay(500);
   }
 
