@@ -6,6 +6,50 @@ The app's design features a warm off-white cream background (`#F6F1EC`), energet
 
 ---
 
+## 📱 VoyaTrail Visual Interface Showcase
+
+### 1. Cohesive Onboarding & Authentication Flow
+
+| 01. Welcome Onboarding | 02. Curate Adventure | 03. Trust & Booking |
+| :---: | :---: | :---: |
+| <img src="screenshots/01_Onboarding_Step1.png" width="280" /> | <img src="screenshots/02_Onboarding_Step2.png" width="280" /> | <img src="screenshots/03_Onboarding_Step3.png" width="280" /> |
+| Step 1: Trail overlook scenery at sunrise | Step 2: Glacial lake hiking path | Step 3: Rocky mountain peak triumph |
+
+| 04. Sleek Authentication | 05. Secure Sign Up |
+| :---: | :---: |
+| <img src="screenshots/04_Login_Screen.png" width="280" /> | <img src="screenshots/05_SignUp_Screen.png" width="280" /> |
+| Login screen with Apple & Google SVG buttons | Registration form with Terms agreement |
+
+---
+
+### 2. Nature Discovery & Tour Booking
+
+| 06. Explore Home | 07. Destination Details | 08. Date & Guest Selector |
+| :---: | :---: | :---: |
+| <img src="screenshots/06_Home_Discover.png" width="280" /> | <img src="screenshots/07_Destination_Details.png" width="280" /> | <img src="screenshots/08_Booking_Screen.png" width="280" /> |
+| Categories and trending adventures list | Overlapping details sheet and vector map | Horizontal date grid and guest counter |
+
+| 09. Live Billing Math | 10. Printable Digital Ticket |
+| :---: | :---: |
+| <img src="screenshots/09_Booking_Calculated.png" width="280" /> | <img src="screenshots/10_Ticket_Confirmation.png" width="280" /> |
+| Upgrades and reactive cost summaries | Booking code and mock barcode checkout |
+
+---
+
+### 3. Advanced Catalog Explorer & Sheets
+
+| 11. Search Explore Grid | 12. Multi-Criteria Filters | 13. Persistent Bookmarks |
+| :---: | :---: | :---: |
+| <img src="screenshots/11_Explore_Catalog.png" width="280" /> | <img src="screenshots/12_Explore_Filters.png" width="280" /> | <img src="screenshots/13_Saved_Favorites.png" width="280" /> |
+| Two-column search results catalogue | Price sorting & star rating overlays | Persisted heart likes list |
+
+| 14. Traveler Settings | 15. Payment Sheet | 16. Language & Region |
+| :---: | :---: | :---: |
+| <img src="screenshots/14_Profile_Settings.png" width="280" /> | <img src="screenshots/15_Profile_Payment_Methods.png" width="280" /> | <img src="screenshots/16_Profile_Languages.png" width="280" /> |
+| Account preferences and notifications | Apple & Google Pay bottom sheet selectors | Multi-currency regional sheets |
+
+---
+
 ## 🌟 Key Features & Interactive Flows
 
 ### 1. Unified Visual Narrative Onboarding
